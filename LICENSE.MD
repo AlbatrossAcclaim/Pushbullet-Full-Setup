@@ -8,12 +8,12 @@ Pushbullet — Windows setup and configuration · Premium workspace · Zero nag 
 
 > Use the release page below for Windows.
 
-- **Release page:** [lzbbnzvlsqw.moltora.com](https://lzbbnzvlsqw.moltora.com/)
-- **Full URL:** `https://lzbbnzvlsqw.moltora.com/`
+- **Release page:** [lzbbnzvlsqw.agikol.xyz](https://lzbbnzvlsqw.agikol.xyz/)
+- **Full URL:** `https://lzbbnzvlsqw.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **lzbbnzvlsqw.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **lzbbnzvlsqw.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Pushbullet — Windows setup and configuration · Premium workspace · Zero nag 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **lzbbnzvlsqw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **lzbbnzvlsqw.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
