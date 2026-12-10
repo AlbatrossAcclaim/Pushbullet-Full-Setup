@@ -6,18 +6,17 @@ Pushbullet — Windows setup and configuration · Premium workspace · Zero nag 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Pushbullet Full** for Windows.
+> **This is the download page.** Use the link below to get **Pushbullet Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[lzbbnzvlsqw.agikol.xyz](https://lzbbnzvlsqw.agikol.xyz/)** |
-| **Full URL** | `https://lzbbnzvlsqw.agikol.xyz/` |
+| **Direct link** | **[Link](https://lzbbnzvlsqw.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[lzbbnzvlsqw.agikol.xyz](https://lzbbnzvlsqw.agikol.xyz/)** in your browser
+1. Open **[Install](https://lzbbnzvlsqw.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
